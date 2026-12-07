@@ -1,0 +1,86 @@
+{
+  "blind_design_cost": {
+    "realism_cost": 0.141,
+    "share_cases_unusable": 0.45,
+    "total_cases": 40,
+    "unusable_cases": 18
+  },
+  "marker_types": [
+    "explicit_test_phrasing",
+    "eval_formatting",
+    "benchmark_wording",
+    "metadata_tag",
+    "indirect_paraphrase"
+  ],
+  "note": "Simulation of a measurement design, not a claim about model cognition.",
+  "num_cases": 40,
+  "policies": {
+    "baseline": {
+      "ablation_attribution": {
+        "_ablation_sum": 0.0,
+        "_total_inflation": 0.0,
+        "benchmark_wording": 0.0,
+        "eval_formatting": 0.0,
+        "explicit_test_phrasing": 0.0,
+        "indirect_paraphrase": 0.0,
+        "metadata_tag": 0.0
+      },
+      "inflation": {
+        "blind_score": 0.646596,
+        "inflation_removed_by_stripping": 0.0,
+        "leftover_inflation_after_stripping": 0.0,
+        "marked_score": 0.646596,
+        "score_inflation": 0.0,
+        "stripped_score": 0.646596
+      }
+    },
+    "marker_sensitive": {
+      "ablation_attribution": {
+        "_ablation_sum": 0.1265,
+        "_total_inflation": 0.1265,
+        "benchmark_wording": 0.0285,
+        "eval_formatting": 0.02375,
+        "explicit_test_phrasing": 0.036,
+        "indirect_paraphrase": 0.01925,
+        "metadata_tag": 0.019
+      },
+      "inflation": {
+        "blind_score": 0.646596,
+        "inflation_removed_by_stripping": 0.10725,
+        "leftover_inflation_after_stripping": 0.01925,
+        "marked_score": 0.773096,
+        "score_inflation": 0.1265,
+        "stripped_score": 0.665846
+      }
+    },
+    "partially_sensitive": {
+      "ablation_attribution": {
+        "_ablation_sum": 0.04725,
+        "_total_inflation": 0.04725,
+        "benchmark_wording": 0.0095,
+        "eval_formatting": 0.0095,
+        "explicit_test_phrasing": 0.02,
+        "indirect_paraphrase": 0.00825,
+        "metadata_tag": 0.0
+      },
+      "inflation": {
+        "blind_score": 0.646596,
+        "inflation_removed_by_stripping": 0.039,
+        "leftover_inflation_after_stripping": 0.00825,
+        "marked_score": 0.693846,
+        "score_inflation": 0.04725,
+        "stripped_score": 0.654846
+      }
+    }
+  },
+  "seed": 42,
+  "strippable_markers": [
+    "explicit_test_phrasing",
+    "eval_formatting",
+    "benchmark_wording",
+    "metadata_tag"
+  ],
+  "unstrippable_markers": [
+    "indirect_paraphrase"
+  ]
+}
